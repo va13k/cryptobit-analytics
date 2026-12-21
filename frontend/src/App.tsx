@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import Navbar from './navbar';
+import Navbar from './Navbar';
 import GreetingBg from '../public/greeting_bg.jpg';
 
 export default function App() {
